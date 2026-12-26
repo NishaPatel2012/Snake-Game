@@ -1,0 +1,43 @@
+GitHub CLI
+
+
+E7CE-80D5
+
+
+ https://github.com/NISHA-PATEL2002/snake-game
+
+******cd snake-game/
+
+main
+
+
+Classic snake game-
+The classic Snake game is a simple arcade game where the player controls a snake that moves around a grid or screen. The objective is to eat food items that appear randomly, which causes the snake to grow longer. The game ends if the snake runs into the walls or into itself. The challenge increases as the snake grows, making it harder to avoid collisions. Snake was popularized by early mobile phones and has become a classic example of a simple, addictive video game.
+
+
+
+Copilot Prompts
+
+1  How to create a public repository using the github cli?
+2  what is the classic snake game
+3  can you give me code for classic snake game in javascript
+4  can you give me code for this game in a javascript file
+5  can you provide comments in this code to make it easier to read
+6  how do i call this code using an html file
+7  how can i add obstacles to the game
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+accessCode=685-617-832 locale=en-US clickNum=694912256549181
